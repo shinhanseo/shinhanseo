@@ -1,14 +1,14 @@
 # 신한서 | Mobile App Developer
 
-**5개의 모바일 앱을 기획부터 개발·스토어 심사·배포까지 직접 진행했습니다.**
+**개인 프로젝트 5개와 팀 프로젝트 1개로 총 6개의 모바일 앱을 개발하고 배포했습니다.**
 
 SwiftUI로 iOS 앱을, Kotlin·Jetpack Compose로 Android 앱을 개발합니다.
 React Native와 Flutter로 두 플랫폼을 함께 지원하는 앱도 만들었습니다.
 알림, 위치, 카메라, 실시간 채팅 등 모바일 환경의 기능을 사용자 흐름에 맞게 구현해왔습니다.
 
 <p>
-  <img src="./profile/badges/released-apps.svg" alt="Released Apps 5" />
-  <img src="./profile/badges/app-store.svg" alt="App Store 4" />
+  <img src="./profile/badges/released-apps.svg" alt="Released Apps 6" />
+  <img src="./profile/badges/app-store.svg" alt="App Store 5" />
   <img src="./profile/badges/google-play.svg" alt="Google Play 4" />
 </p>
 
@@ -113,6 +113,22 @@ React Native와 Flutter로 두 플랫폼을 함께 지원하는 앱도 만들었
 ---
 
 ## Team Experience
+
+### DALM (닮) | 닮은 사진으로 시작하는 익명 엽서
+
+하루 한 장 올린 사진과 닮은 장면을 AI가 최대 7일 동안 찾고, 두 사진이 연결되면 촬영한 사람끼리 익명으로 엽서를 주고받는 앱입니다.
+
+팀에서 **Flutter 앱 개발과 iOS 배포**를 담당했습니다.
+
+- 매칭 상세 화면에서 다각형 애니메이션이 깜빡이거나 중복 재생되는 문제를 수정했습니다. ([PR #91](https://github.com/Team-HandBridge/frontend/pull/91))
+- 월별 요약 카드에 상세 화면으로 이어지는 화살표를 추가하고, 첫 달에는 이전 기록이 없는 상태를 별도 카드로 표시했습니다. ([PR #92](https://github.com/Team-HandBridge/frontend/pull/92))
+
+`Flutter` `Dart`
+
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6845113881)
+[![Team Repository](https://img.shields.io/badge/Team_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Team-HandBridge/frontend)
+
+---
 
 ### PAUZE | HSP를 위한 감정 안정 서비스
 
