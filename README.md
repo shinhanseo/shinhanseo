@@ -2,8 +2,8 @@
 
 **개인 프로젝트 5개와 팀 프로젝트 1개로 총 6개의 모바일 앱을 개발하고 배포했습니다.**
 
-SwiftUI로 iOS 앱을, Kotlin·Jetpack Compose로 Android 앱을 개발합니다.
-React Native와 Flutter로 두 플랫폼을 함께 지원하는 앱도 만들었습니다.
+Kotlin과 Jetpack Compose로 Android 앱을 개발합니다.
+React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들었습니다.
 알림, 위치, 카메라, 실시간 채팅 등 모바일 환경의 기능을 사용자 흐름에 맞게 구현해왔습니다.
 
 <p>
@@ -24,12 +24,12 @@ React Native와 Flutter로 두 플랫폼을 함께 지원하는 앱도 만들었
 카메라로 비춘 장면에 어울리는 구도를 추천하고,
 **화면 위에 인물의 위치와 크기를 표시해 촬영을 돕는 앱**입니다.
 
-- iOS는 AVFoundation, Android는 CameraX로 카메라 미리보기와 촬영 기능을 구현했습니다.
+- Android에서 CameraX로 카메라 미리보기와 촬영 기능을 구현했습니다.
 - Android 기기에서 장소와 객체를 인식하고, 장면이 안정되면 서버에 구도 추천을 요청하도록 했습니다.
 - 예시 사진의 포즈를 촬영 화면에 겹쳐 보여주고, 드래그와 핀치로 가이드의 위치와 크기를 조절할 수 있게 했습니다.
 - Amplitude로 구도 변경, 템플릿 적용, 가이드 촬영 완료 이벤트를 기록해 촬영 전환율을 분석할 수 있게 했습니다.
 
-`SwiftUI` `AVFoundation` `Kotlin` `Jetpack Compose` `CameraX` `ONNX Runtime` `TypeScript` `Amplitude`
+`Kotlin` `Jetpack Compose` `CameraX` `ONNX Runtime` `TypeScript` `Amplitude`
 
 [![iOS Repo](https://img.shields.io/badge/iOS_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/dearshot-ios)
 [![Android & Backend Repo](https://img.shields.io/badge/Android_%26_Backend_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/dearshot)
