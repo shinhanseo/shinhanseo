@@ -8,7 +8,7 @@ React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들�
 
 <p>
   <img src="./profile/badges/released-apps.svg" alt="Released Apps 6" />
-  <img src="./profile/badges/app-store.svg" alt="App Store 5" />
+  <img src="./profile/badges/app-store.svg?v=5" alt="App Store 5" />
   <img src="./profile/badges/google-play.svg" alt="Google Play 4" />
 </p>
 
