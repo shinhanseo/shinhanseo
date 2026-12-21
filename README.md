@@ -1,14 +1,14 @@
 # 신한서 | Mobile App Developer
 
-**4개의 모바일 앱을 기획부터 개발·스토어 심사·배포까지 직접 진행했습니다.**
+**5개의 모바일 앱을 기획부터 개발·스토어 심사·배포까지 직접 진행했습니다.**
 
-Kotlin·Jetpack Compose로 네이티브 Android 앱을,
-React Native와 Flutter로 iOS·Android 앱을 개발합니다.
+SwiftUI로 iOS 앱을, Kotlin·Jetpack Compose로 Android 앱을 개발합니다.
+React Native와 Flutter로 두 플랫폼을 함께 지원하는 앱도 만들었습니다.
 알림, 위치, 카메라, 실시간 채팅 등 모바일 환경의 기능을 사용자 흐름에 맞게 구현해왔습니다.
 
 <p>
-  <img src="./profile/badges/released-apps.svg" alt="Released Apps 4" />
-  <img src="./profile/badges/app-store.svg" alt="App Store 3" />
+  <img src="./profile/badges/released-apps.svg" alt="Released Apps 5" />
+  <img src="./profile/badges/app-store.svg" alt="App Store 4" />
   <img src="./profile/badges/google-play.svg" alt="Google Play 4" />
 </p>
 
@@ -18,6 +18,25 @@ React Native와 Flutter로 iOS·Android 앱을 개발합니다.
 
 개인 프로젝트의 기획·UI/UX 디자인·클라이언트 개발을 담당했으며,
 서버가 필요한 서비스는 백엔드까지 구현했습니다.
+
+### DearShot | 장면에 맞는 인물 사진 구도 추천
+
+카메라로 비춘 장면에 어울리는 구도를 추천하고,
+**화면 위에 인물의 위치와 크기를 표시해 촬영을 돕는 앱**입니다.
+
+- iOS는 AVFoundation, Android는 CameraX로 카메라 미리보기와 촬영 기능을 구현했습니다.
+- Android 기기에서 장소와 객체를 인식하고, 장면이 안정되면 서버에 구도 추천을 요청하도록 했습니다.
+- 예시 사진의 포즈를 촬영 화면에 겹쳐 보여주고, 드래그와 핀치로 가이드의 위치와 크기를 조절할 수 있게 했습니다.
+- Amplitude로 구도 변경, 템플릿 적용, 가이드 촬영 완료 이벤트를 기록해 촬영 전환율을 분석할 수 있게 했습니다.
+
+`SwiftUI` `AVFoundation` `Kotlin` `Jetpack Compose` `CameraX` `ONNX Runtime` `TypeScript` `Amplitude`
+
+[![iOS Repo](https://img.shields.io/badge/iOS_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/dearshot-ios)
+[![Android & Backend Repo](https://img.shields.io/badge/Android_%26_Backend_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/dearshot)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/dearshot/id6844153915)
+[![Velog Series](https://img.shields.io/badge/Velog_Series-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@imkara/series/DearShot)
+
+---
 
 ### noti. | 온디바이스 AI 알림 관리
 
