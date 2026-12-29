@@ -10,8 +10,6 @@
 
 Kotlin과 Jetpack Compose로 Android 앱을 만듭니다. 사용자 리뷰를 읽을 때는 어떤 순간에 불편했는지부터 살펴봅니다. 출발했곰에서도 처음엔 알림 시각만 바꾸려 했지만, 리뷰를 다시 읽고 여러 번 알림을 받고 싶다는 요청을 파악해 5개 시점 중 원하는 만큼 고를 수 있도록 바꿨습니다.
 
-[Android](#android)　·　[크로스 플랫폼](#크로스-플랫폼)　·　[팀 프로젝트](#팀-프로젝트)
-
 ## Android
 
 ### noti.　·　중요한 알림을 골라 이유까지 알려주는 앱
@@ -22,7 +20,9 @@ Kotlin과 Jetpack Compose로 Android 앱을 만듭니다. 사용자 리뷰를 �
 - **모델 선택**　AI 모델 후보 7개를 비교했습니다. 오탐이 조금 늘더라도 중요한 알림을 덜 놓치는 쪽에 무게를 두고, 모델 크기까지 고려해 KoEn-E5-Tiny INT8을 선택했습니다.
 - **검증**　실제 알림 145개를 활용한 개발 단계 평가에서 중요 알림 재현율은 92.3%, 모델 크기는 36.5 MiB였습니다. 중요도 판단 로직은 JUnit으로 테스트했습니다.
 
-[![Android Repo](https://img.shields.io/badge/Android_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/noti) [![Model Report](https://img.shields.io/badge/Model_Report-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/noti/blob/main/ml/reports/compact_mobile_onnx_validation_v2.md) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.hanseo.noti)
+[![Android Repo](https://img.shields.io/badge/Android_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/noti) [![Model Report](https://img.shields.io/badge/Model_Report-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/noti/blob/main/ml/reports/compact_mobile_onnx_validation_v2.md) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.hanseo.noti) [![Velog Series](https://img.shields.io/badge/Velog_Series-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@imkara/series/noti.)
+
+---
 
 ### DearShot　·　카메라 화면에 인물 사진 구도를 안내하는 앱
 
@@ -32,7 +32,7 @@ Kotlin과 Jetpack Compose로 Android 앱을 만듭니다. 사용자 리뷰를 �
 - **촬영 가이드**　장면이 안정되면 서버에 구도를 요청하고, 사용자가 예시 사진 속 인물의 위치와 크기를 화면에서 직접 조절할 수 있게 했습니다.
 - **사용자 행동 분석**　구도 변경부터 촬영 완료까지의 행동을 기록했습니다. 셔터를 눌러도 저장에 실패할 수 있어 파일 저장이 끝났을 때 촬영 완료로 집계했습니다.
 
-[![Android Repo](https://img.shields.io/badge/Android_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/dearshot) [![iOS Repo](https://img.shields.io/badge/iOS_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/dearshot-ios) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/dearshot/id6844153915)
+[![Android Repo](https://img.shields.io/badge/Android_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/dearshot) [![iOS Repo](https://img.shields.io/badge/iOS_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/dearshot-ios) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/dearshot/id6844153915) [![Velog Series](https://img.shields.io/badge/Velog_Series-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@imkara/series/DearShot)
 
 ## 크로스 플랫폼
 
@@ -44,13 +44,37 @@ Kotlin과 Jetpack Compose로 Android 앱을 만듭니다. 사용자 리뷰를 �
 - **알람 처리**　Android의 AlarmManager와 iOS의 AlarmKit을 연동했습니다. 알람 권한이 없으면 일반 알림으로 전환합니다.
 - **약속 입력**　날짜와 시간을 고를 때마다 다른 화면으로 이동하던 흐름을 바텀시트로 바꾸고 ‘오늘’과 ‘내일’ 버튼을 추가했습니다.
 
-[![Frontend Repo](https://img.shields.io/badge/Frontend_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/meet_alarm) [![Backend Repo](https://img.shields.io/badge/Backend_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/meet_alarm_backend) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6759585246) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.imkara1.meetalarm)
+[![Frontend Repo](https://img.shields.io/badge/Frontend_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/meet_alarm) [![Backend Repo](https://img.shields.io/badge/Backend_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/meet_alarm_backend) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6759585246) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.imkara1.meetalarm) [![Velog Series](https://img.shields.io/badge/Velog_Series-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@imkara/series/%EC%A7%80%EA%B8%88%EC%9D%B4%EB%8B%88)
 
-| 개인 프로젝트 | 주요 구현 | 출시 |
-| --- | --- | --- |
-| **모행**<br>[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/trip_mate) · Flutter | 제주 여행 동행을 찾고 일정을 조율하는 앱입니다. Socket.IO 실시간 채팅, Drift 메시지 저장, FCM 푸시를 구현했습니다. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6771613106) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.hanseo.mohaeng) |
-| **머문**<br>[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/meomun) · React Native | 사진과 감정을 장소에 남기는 앱입니다. 지도에서 기록을 찾고 월별 통계로 감정의 변화를 돌아볼 수 있게 했습니다. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6787008881) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.hanseo.meomun&hl=ko) |
-| **모금**<br>[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/mogeum) · React Native | 사진으로 마신 술을 기록하고 취향에 맞는 메뉴를 추천받는 앱입니다. SOPT 파일럿 트랙에서 Codex와 Claude Code로 기획부터 구현까지 진행하고 직접 테스트하며 긴 노트를 편집할 때 화면이 흔들리는 문제를 해결했습니다. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6829393325) |
+---
+
+### 모행　·　제주 여행 동행 매칭
+
+`Flutter`
+
+제주 여행 동행을 찾고 일정을 조율하는 앱입니다. Socket.IO 실시간 채팅, Drift 메시지 저장, FCM 푸시를 구현했습니다.
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/trip_mate) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6771613106) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.hanseo.mohaeng) [![Velog Series](https://img.shields.io/badge/Velog_Series-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@imkara/series/%EB%AA%A8%ED%96%89)
+
+---
+
+### 머문　·　장소에 남기는 감정 기록
+
+`React Native`
+
+사진과 감정을 장소에 남기는 앱입니다. 지도에서 기록을 찾고 월별 통계로 감정의 변화를 돌아볼 수 있게 했습니다.
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/meomun) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6787008881) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.hanseo.meomun&hl=ko) [![Velog Series](https://img.shields.io/badge/Velog_Series-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@imkara/series/%EB%A8%B8%EB%AC%B8)
+
+---
+
+### 모금　·　사진으로 남기는 한 잔 기록
+
+`React Native`
+
+사진으로 마신 술을 기록하고 취향에 맞는 메뉴를 추천받는 앱입니다. SOPT 파일럿 트랙에서 Codex와 Claude Code로 기획부터 구현까지 진행하고 직접 테스트하며 긴 노트를 편집할 때 화면이 흔들리는 문제를 해결했습니다.
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/mogeum) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6829393325)
 
 ## 팀 프로젝트
 
@@ -62,11 +86,15 @@ Flutter로 홈, 매칭, 엽서 기능을 개발하고 마이페이지 상세 화
 
 [![Pull Request](https://img.shields.io/badge/Pull_Request-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Team-HandBridge/frontend/pull/91) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6845113881)
 
+---
+
 ### 부끄부끄　·　SOPT 솝커톤
 
 의류 사진의 배경을 지우는 외부 API에 무료 호출 제한이 있었습니다. Android에서 ML Kit으로 직접 배경을 제거하는 방식을 제안하고 구현해, 외부 API 호출 없이 핵심 기능을 시연할 수 있었습니다.
 
 [![Android Repo](https://img.shields.io/badge/Android_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SOPT-all/39-SOPKATHON-ANDROID-ANDROID2)
+
+---
 
 ### PAUZE　·　감각에 민감한 사용자를 위한 휴식 앱
 
