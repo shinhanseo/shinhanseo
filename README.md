@@ -126,8 +126,8 @@ React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들�
 
 `React Native` `Expo` `TypeScript` `Supabase`
 
-[![Repository](https://github.com/shinhanseo/mogeum)
-[![App Store](https://apps.apple.com/kr/app/id6829393325)
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shinhanseo/mogeum)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6829393325)
 
 ---
 
@@ -158,7 +158,7 @@ SOPT 솝커톤에서 **의류 사진의 배경을 제거하는 Android 기능**�
 
 `Kotlin` `ML Kit`
 
-[![Team Repository](https://github.com/SOPT-all/39-SOPKATHON-ANDROID-ANDROID2)
+[![Team Repository](https://img.shields.io/badge/Team_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SOPT-all/39-SOPKATHON-ANDROID-ANDROID2)
 
 ---
 
