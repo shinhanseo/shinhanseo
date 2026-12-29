@@ -1,6 +1,6 @@
 # 신한서 | Mobile App Developer
 
-**모바일 앱 7개를 개발해 출시했습니다. 이 중 3개는 두 스토어에 모두 출시했습니다.**
+**개인 프로젝트 6개와 팀 프로젝트 1개로 총 7개의 모바일 앱을 개발하고 출시했습니다.**
 
 Kotlin과 Jetpack Compose로 Android 앱을 개발합니다.
 React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들었습니다.
