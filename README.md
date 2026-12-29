@@ -1,14 +1,14 @@
 # 신한서 | Mobile App Developer
 
-**개인 프로젝트 5개와 팀 프로젝트 1개로 총 6개의 모바일 앱을 개발하고 배포했습니다.**
+**모바일 앱 7개를 개발해 출시했습니다. 이 중 3개는 두 스토어에 모두 출시했습니다.**
 
 Kotlin과 Jetpack Compose로 Android 앱을 개발합니다.
 React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들었습니다.
 알림, 위치, 카메라, 실시간 채팅 등 모바일 환경의 기능을 사용자 흐름에 맞게 구현해왔습니다.
 
 <p>
-  <img src="./profile/badges/released-apps.svg" alt="Released Apps 6" />
-  <img src="./profile/badges/app-store.svg?v=5" alt="App Store 5" />
+  <img src="./profile/badges/released-apps.svg?v=7" alt="Released Apps 7" />
+  <img src="./profile/badges/app-store.svg?v=6" alt="App Store 6" />
   <img src="./profile/badges/google-play.svg" alt="Google Play 4" />
 </p>
 
