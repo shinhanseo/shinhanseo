@@ -7,8 +7,8 @@ React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들�
 알림, 위치, 카메라, 실시간 채팅 등 모바일 환경의 기능을 사용자 흐름에 맞게 구현해왔습니다.
 
 <p>
-  <img src="./profile/badges/released-apps.svg?v=7" alt="Released Apps 7" />
-  <img src="./profile/badges/app-store.svg?v=6" alt="App Store 6" />
+  <img src="./profile/badges/released-apps.svg?v=7.1" alt="Released Apps 7" />
+  <img src="./profile/badges/app-store.svg?v=6.1" alt="App Store 6" />
   <img src="./profile/badges/google-play.svg?v=5" alt="Google Play 5" />
 </p>
 
