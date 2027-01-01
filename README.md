@@ -9,7 +9,7 @@ React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들�
 <p>
   <img src="./profile/badges/released-apps.svg?v=7" alt="Released Apps 7" />
   <img src="./profile/badges/app-store.svg?v=6" alt="App Store 6" />
-  <img src="./profile/badges/google-play.svg" alt="Google Play 4" />
+  <img src="./profile/badges/google-play.svg?v=5" alt="Google Play 5" />
 </p>
 
 ---
@@ -138,7 +138,7 @@ React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들�
 
 하루 한 장 올린 사진과 닮은 장면을 AI가 최대 7일 동안 찾고, 두 사진이 연결되면 촬영한 사람끼리 익명으로 엽서를 주고받는 앱입니다.
 
-<strong>가천대학교 P-프로젝트 최우수상(1위)</strong>을 수상했습니다.
+<strong>가천대학교 P-프로젝트 최우수상(1위)</strong>을 수상했습니다. 팀과 함께 **App Store와 Google Play에 정식 출시**했습니다.
 
 팀에서 Flutter로 **홈 화면과 매칭·엽서 기능**을 개발하고, **마이페이지 상세 화면 개편**과 iOS 배포를 담당했습니다.
 
@@ -148,6 +148,7 @@ React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들�
 `Flutter` `Dart`
 
 [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6845113881)
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.goodshot.dalm&hl=ko)
 [![Team Repository](https://img.shields.io/badge/Team_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Team-HandBridge/frontend)
 
 ---
