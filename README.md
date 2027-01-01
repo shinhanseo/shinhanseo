@@ -147,9 +147,9 @@ React Native와 Flutter로 Android와 iOS를 모두 지원하는 앱도 만들�
 
 `Flutter` `Dart`
 
+[![Team Repository](https://img.shields.io/badge/Team_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Team-HandBridge/frontend)
 [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6845113881)
 [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.goodshot.dalm&hl=ko)
-[![Team Repository](https://img.shields.io/badge/Team_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Team-HandBridge/frontend)
 
 ---
 
